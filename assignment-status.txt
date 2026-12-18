@@ -1,0 +1,13 @@
+Card Name: Assign investigators & update case status
+
+Description:Actor: Case Manager / Investigator. Assign active investigators and update allowed case statuses. Each status/assignment change must be retained in case history/audit records.
+
+ACCEPTANCE CRITERIA
+
+Authorized users can assign eligible investigators to a case.
+
+Only permitted case-status transitions are accepted.
+
+Assignment and status changes record actor and timestamp in history/audit.
+
+Unauthorized users cannot change assignments or status.
