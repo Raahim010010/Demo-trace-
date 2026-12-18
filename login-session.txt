@@ -1,0 +1,13 @@
+Card Name: Secure login, logout & session
+
+Description: Actor: Investigator / Authorized User. Authenticate users and terminate sessions securely. FR-01.1 valid login; FR-01.2 reject invalid credentials without revealing whether username or password was wrong; FR-01.3 logout ends active session. Include session timeout from the scope table.
+
+ACCEPTANCE CRITERIA
+
+Valid credentials create an authenticated session.
+
+Invalid credentials are rejected with a generic error message.
+
+Logout invalidates the session; expired sessions require authentication again.
+
+Protected pages and API routes cannot be accessed without a valid session.
